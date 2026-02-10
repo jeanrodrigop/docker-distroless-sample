@@ -1,0 +1,1 @@
+# docker-distroless-sample
